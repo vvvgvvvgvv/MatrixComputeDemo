@@ -1,0 +1,4 @@
+/Users/mima4ge1/Documents/codex1/MatrixComputeDemo/build/CMakeFiles/MatrixComputeDemo.dir
+/Users/mima4ge1/Documents/codex1/MatrixComputeDemo/build/CMakeFiles/MatrixComputeTests.dir
+/Users/mima4ge1/Documents/codex1/MatrixComputeDemo/build/CMakeFiles/edit_cache.dir
+/Users/mima4ge1/Documents/codex1/MatrixComputeDemo/build/CMakeFiles/rebuild_cache.dir
